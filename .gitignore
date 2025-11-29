@@ -1,0 +1,102 @@
+# =========================================
+# Node / NPM
+# =========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================================
+# Expo / React Native
+# =========================================
+.expo/
+.expo-shared/
+.expo/web-build/
+.expo/dev/
+.expo/packager-info.json
+.expo/react-native-console.json
+
+# expo prebuild output
+android/
+ios/
+web-build/
+dist/
+
+# Metro bundler cache
+.metro/
+cache/
+.expo/*.json
+
+# =========================================
+# Environment Files
+# =========================================
+.env
+.env.*
+*.env.local
+*.env.production
+*.env.development
+
+# =========================================
+# OS generated files
+# =========================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.temp
+
+# =========================================
+# Logs
+# =========================================
+logs/
+*.log
+*.log.*
+
+# =========================================
+# VS Code / IDE
+# =========================================
+.vscode/
+.idea/
+*.iml
+
+# =========================================
+# Expo Assets (auto-generated)
+# =========================================
+assets/*.png
+assets/*.jpg
+assets/*.jpeg
+assets/*.webp
+assets/*.gif
+
+# DO NOT ignore your own icons/splash manually added
+# Add exceptions if needed:
+# !assets/icon.png
+# !assets/splash.png
+
+# =========================================
+# Babel / TypeScript
+# =========================================
+babel.config.js
+tsconfig.tsbuildinfo
+
+# =========================================
+# Build / Output
+# =========================================
+build/
+out/
+*.apk
+*.aab
+*.ipa
+*.manifest
+
+# Expo preview builds
+*.expo
+
+# =========================================
+# Misc
+# =========================================
+coverage/
+npm-packages-offline-cache/
+package-lock.json
